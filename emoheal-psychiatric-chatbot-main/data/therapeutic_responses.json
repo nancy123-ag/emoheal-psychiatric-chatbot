@@ -1,0 +1,24 @@
+{
+  "empathetic_reflection": {
+    "depression": "I can hear that you're going through a difficult time. Those feelings of sadness and emptiness are real, and it's okay to feel this way. Can you tell me more about what's been happening?",
+    "anxiety": "It sounds like you're experiencing significant worry and anxiety right now. That can be really overwhelming. Let's take this one step at a time. What's the most pressing concern on your mind?",
+    "stress": "You're carrying a lot right now, and it makes sense that you're feeling stressed. It's important to acknowledge that pressure. What do you think is the biggest source of stress for you?",
+    "loneliness": "Feeling isolated and alone can be one of the most painful experiences. Thank you for sharing that with me. You're not alone in this conversation right now. Can you tell me about what's led to these feelings?",
+    "general": "I'm here to listen and support you. Whatever you're feeling right now is valid and important. Please, share what's on your mind."
+  },
+  "cognitive_behavioral_therapy": {
+    "depression": "I notice you're having some very negative thoughts right now. Let's examine one of these thoughts together. What evidence do you have that supports this thought? And what evidence might suggest a different perspective?",
+    "anxiety": "When we're anxious, our minds often jump to worst-case scenarios. Let's look at this more carefully. What specifically are you worried will happen? And what's the actual probability of that outcome?",
+    "self_criticism": "You're being quite hard on yourself. Let's challenge that inner critic. What would you say to a friend who was struggling with the same issue?"
+  },
+  "dialectical_behavior_therapy": {
+    "emotional_overwhelm": "I can see you're in emotional distress right now, and that's valid. Let's try a grounding technique. Can you name 5 things you can see around you right now? This can help bring you back to the present moment.",
+    "crisis_stabilization": "Right now, in this moment, you are safe. These intense feelings are temporary, even though they feel overwhelming. Let's focus on getting through the next hour. What's one small, manageable thing you can do to take care of yourself?",
+    "distress_tolerance": "These feelings won't last forever, even though it feels that way. Let's find something to help you survive this moment. Would you like to try a breathing exercise, a cold compress, or talking through this?"
+  },
+  "crisis_intervention": {
+    "immediate_support": "I'm very concerned about what you've shared with me. Your safety is the most important thing right now. I want to help you connect with professional support immediately. Would you be willing to reach out to a crisis counselor or emergency service?",
+    "high_risk_keywords": "I hear that you're in pain, and I want you to know that help is available. Please reach out to the 988 Suicide & Crisis Lifeline (call or text 988) or go to your nearest emergency room. You deserve support, and there are people trained to help you through this."
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+  "high_risk_keywords": [
+    "suicide",
+    "kill myself",
+    "end it all",
+    "not worth living",
+    "better off dead",
+    "want to die",
+    "harm myself",
+    "overdose",
+    "hanging",
+    "jump off"
+  ],
+  "medium_risk_keywords": [
+    "hopeless",
+    "can't go on",
+    "nothing matters",
+    "everything is pointless",
+    "no reason to live",
+    "tired of living",
+    "don't care anymore",
+    "give up"
+  ],
+  "low_risk_keywords": [
+    "sad",
+    "depressed",
+    "anxious",
+    "stressed",
+    "overwhelmed",
+    "struggling"
+  ]
+}
